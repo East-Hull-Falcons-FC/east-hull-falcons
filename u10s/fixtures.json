@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-16",
+ "updated": "2026-11-23",
  "fixtures": [
   {
    "date": "2026-09-20",
@@ -150,8 +150,14 @@
    "venue": "Alderman Kneeshaw Park",
    "ko": "11:00",
    "type": "League",
-   "g1": null,
-   "g2": null
+   "g1": [
+    0.0,
+    3.0
+   ],
+   "g2": [
+    2.0,
+    1.0
+   ]
   }
  ]
 }
